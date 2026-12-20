@@ -1,0 +1,22 @@
+body {
+      background-color: #FBFAF8;
+      color: #162338;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    h1, h2, h3, .font-display {
+      font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+    }
+    .hero-grid {
+      background-color: #FBFAF8;
+      background-image:
+        linear-gradient(to right, rgba(24, 52, 89, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(24, 52, 89, 0.04) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+    .card-base {
+      background: #FFFFFF;
+      border: 1px solid #E2E7EE;
+      border-radius: 0.75rem;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
