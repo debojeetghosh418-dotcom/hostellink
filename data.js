@@ -48,7 +48,7 @@ function getQrSvg(size = 84) {
 const INITIAL_DATA = {
   currentUser: null, // null | { id, name, email, role: 'student'|'warden'|'admin', hostel, block, floor, room }
   accounts: [
-    { id: 'u1', name: 'Debojeet Ghosh', email: 'debojeet.sit@gmail.com', role: 'admin', hostelScope: 'All hostels', collegeId: 'ADMIN-01', mobile: '9845000001' },
+    { id: 'u1', name: 'Debojeet Ghosh', email: 'debojeetghosh418@gmail.com', role: 'admin', hostelScope: 'All hostels', collegeId: 'ADMIN-01', mobile: '9845000001' },
     { id: 'u2', name: 'Raghavendra Rao', email: 'warden.lbs@sit.ac.in', role: 'warden', hostelScope: 'LBS Hostel', collegeId: 'STAFF-12', mobile: '9845000002' },
     { id: 'u3', name: 'Suresh Kulkarni', email: 'warden.bsb@sit.ac.in', role: 'warden', hostelScope: 'BSB Hostel', collegeId: 'STAFF-14', mobile: '9845000003' },
     { id: 'u4', name: 'GreyShire', email: 'greyshire@sit.ac.in', role: 'student', hostelScope: 'LBS Hostel', block: 'LBS', floor: '3', room: '344', collegeId: '1SI24CS042', mobile: '9845012345' },

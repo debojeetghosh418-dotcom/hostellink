@@ -12,14 +12,14 @@ function loadState() {
         return parsed;
       }
     }
-  } catch (e) {}
+  } catch (e) { }
   return JSON.parse(JSON.stringify(INITIAL_DATA));
 }
 
 function saveState() {
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
-  } catch (e) {}
+  } catch (e) { }
 }
 
 let appState = loadState();
@@ -170,7 +170,7 @@ function fallbackCopy(text) {
   ta.value = text;
   document.body.appendChild(ta);
   ta.select();
-  try { document.execCommand('copy'); showToast(`Copied ${text}`, 'info'); } catch (e) {}
+  try { document.execCommand('copy'); showToast(`Copied ${text}`, 'info'); } catch (e) { }
   ta.remove();
 }
 
@@ -325,12 +325,12 @@ function renderLandingPage() {
               </div>
               <div class="space-y-5 relative">
                 ${[
-                  { icon: 'clipboard-list', title: 'You report the problem', desc: 'Details, location and photos' },
-                  { icon: 'search', title: 'You get a tracking ID', desc: 'One reference for the whole case' },
-                  { icon: 'wrench', title: 'Warden assigns a helper', desc: 'With an estimated completion time' },
-                  { icon: 'hammer', title: 'Work is carried out', desc: 'Every update lands on the timeline' },
-                  { icon: 'check', title: 'You confirm the fix', desc: 'Solved — or reopened until it is' }
-                ].map((step, idx, arr) => `
+      { icon: 'clipboard-list', title: 'You report the problem', desc: 'Details, location and photos' },
+      { icon: 'search', title: 'You get a tracking ID', desc: 'One reference for the whole case' },
+      { icon: 'wrench', title: 'Warden assigns a helper', desc: 'With an estimated completion time' },
+      { icon: 'hammer', title: 'Work is carried out', desc: 'Every update lands on the timeline' },
+      { icon: 'check', title: 'You confirm the fix', desc: 'Solved — or reopened until it is' }
+    ].map((step, idx, arr) => `
                   <div class="flex items-start gap-4 relative">
                     ${idx < arr.length - 1 ? '<div class="absolute left-5 top-10 bottom-[-20px] w-px bg-slate-200"></div>' : ''}
                     <div class="w-10 h-10 rounded-xl bg-slate-100 border border-slate-200/80 flex items-center justify-center text-navy shrink-0 z-10">
@@ -374,11 +374,11 @@ function renderLandingPage() {
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           ${[
-            { num: '01', title: 'Submit with exact room details', desc: 'Pick your hostel, block, floor, room, category, and urgency. Attach a photo if helpful.' },
-            { num: '02', title: 'Receive a tracking ID', desc: 'Every complaint gets a unique ID like LBS-26-0008 and appears in the hostel queue immediately.' },
-            { num: '03', title: 'Warden assigns a helper', desc: 'Your hostel warden verifies priority, assigns a matched technician, and sets a target time.' },
-            { num: '04', title: 'Confirm or reopen', desc: 'Once work is marked complete, you confirm it is fixed and rate the repair—or reopen it.' }
-          ].map(item => `
+      { num: '01', title: 'Submit with exact room details', desc: 'Pick your hostel, block, floor, room, category, and urgency. Attach a photo if helpful.' },
+      { num: '02', title: 'Receive a tracking ID', desc: 'Every complaint gets a unique ID like LBS-26-0008 and appears in the hostel queue immediately.' },
+      { num: '03', title: 'Warden assigns a helper', desc: 'Your hostel warden verifies priority, assigns a matched technician, and sets a target time.' },
+      { num: '04', title: 'Confirm or reopen', desc: 'Once work is marked complete, you confirm it is fixed and rate the repair—or reopen it.' }
+    ].map(item => `
             <div class="card-base p-5 bg-cream/60">
               <div class="text-xs font-bold text-tealaccent mb-2">${item.num}</div>
               <h3 class="font-display font-semibold text-slate-900 text-base mb-1.5">${item.title}</h3>
@@ -424,11 +424,11 @@ function renderLandingPage() {
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           ${[
-            { icon: 'clock', title: 'Live status timeline', desc: 'See every transition from Submitted to Assigned, In Progress, Awaiting Confirmation, and Resolved.' },
-            { icon: 'user-check', title: 'Assigned helper details', desc: 'Know who is coming to fix the issue and the estimated completion date and time.' },
-            { icon: 'bell', title: 'Overdue visibility', desc: 'Repairs past their deadline are flagged automatically for the Hostel Warden and Chief Warden.' },
-            { icon: 'shield-check', title: 'Full audit trail', desc: 'Every priority change, reassignment, and remark is logged with name and timestamp.' }
-          ].map(card => `
+      { icon: 'clock', title: 'Live status timeline', desc: 'See every transition from Submitted to Assigned, In Progress, Awaiting Confirmation, and Resolved.' },
+      { icon: 'user-check', title: 'Assigned helper details', desc: 'Know who is coming to fix the issue and the estimated completion date and time.' },
+      { icon: 'bell', title: 'Overdue visibility', desc: 'Repairs past their deadline are flagged automatically for the Hostel Warden and Chief Warden.' },
+      { icon: 'shield-check', title: 'Full audit trail', desc: 'Every priority change, reassignment, and remark is logged with name and timestamp.' }
+    ].map(card => `
             <div class="card-base p-5">
               <div class="w-9 h-9 rounded-lg bg-tealaccent-light text-tealaccent flex items-center justify-center mb-3">
                 <i data-lucide="${card.icon}" class="w-4 h-4"></i>
@@ -473,11 +473,11 @@ function renderLandingPage() {
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
           ${[
-            { q: 'Which hostels are supported?', a: 'BSB Hostel, LBS Hostel, MG Hostel, and Yamuna Hostel at Siddaganga Institute of Technology, Tumkur.' },
-            { q: 'How do I track a complaint without signing in?', a: 'Click "Track with your ID" and enter your tracking ID (for example LBS-26-0008) to see live status and timeline.' },
-            { q: 'What happens when work is marked complete?', a: 'The complaint moves to "Awaiting Confirmation". You can confirm it is fixed with a rating, or reopen it if the issue persists.' },
-            { q: 'Who can access the Management dashboard?', a: 'Hostel Wardens, Chief Wardens, and Administrators invited via Staff Accounts.' }
-          ].map(f => `
+      { q: 'Which hostels are supported?', a: 'BSB Hostel, LBS Hostel, MG Hostel, and Yamuna Hostel at Siddaganga Institute of Technology, Tumkur.' },
+      { q: 'How do I track a complaint without signing in?', a: 'Click "Track with your ID" and enter your tracking ID (for example LBS-26-0008) to see live status and timeline.' },
+      { q: 'What happens when work is marked complete?', a: 'The complaint moves to "Awaiting Confirmation". You can confirm it is fixed with a rating, or reopen it if the issue persists.' },
+      { q: 'Who can access the Management dashboard?', a: 'Hostel Wardens, Chief Wardens, and Administrators invited via Staff Accounts.' }
+    ].map(f => `
             <div class="card-base p-5 bg-cream/50">
               <h3 class="font-display font-semibold text-sm text-slate-900 mb-1.5">${f.q}</h3>
               <p class="text-sm text-slate-600">${f.a}</p>
@@ -653,26 +653,8 @@ function renderLoginPage() {
         </div>
 
         <div class="card-base p-6 sm:p-7 shadow-sm space-y-5">
-          <!-- Quick Demo Logins -->
-          <div class="p-3.5 rounded-lg bg-tealaccent-light/70 border border-tealaccent/20 space-y-2">
-            <div class="text-xs font-semibold text-tealaccent-dark uppercase tracking-wider">Quick Demo Access</div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-              <button onclick="demoLogin('admin')" class="px-3 py-2 bg-navy hover:bg-navy-dark text-white text-xs font-semibold rounded-lg transition">
-                Chief Warden (Admin)
-              </button>
-              <button onclick="demoLogin('student')" class="px-3 py-2 bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 text-xs font-semibold rounded-lg transition">
-                Student (GreyShire)
-              </button>
-            </div>
-          </div>
-
-          <div class="relative flex items-center py-1">
-            <div class="flex-grow border-t border-slate-200"></div>
-            <span class="shrink mx-3 text-xs text-slate-400 uppercase">or email</span>
-            <div class="flex-grow border-t border-slate-200"></div>
-          </div>
-
-          <form onsubmit="handleLoginSubmit(event)" class="space-y-4">
+         
+       <form onsubmit="handleLoginSubmit(event)" class="space-y-4">
             <div>
               <label class="block text-sm font-medium text-slate-800 mb-1">Email *</label>
               <input id="login-email" type="email" required placeholder="you@sit.ac.in"
@@ -1109,15 +1091,15 @@ function renderManagementShell(contentHtml) {
 
           <nav class="px-3 space-y-1">
             ${navItems.map(item => {
-              const active = ui.route === item.route || (item.route === '/management/complaints' && ui.route === '/management/detail');
-              return `
+    const active = ui.route === item.route || (item.route === '/management/complaints' && ui.route === '/management/detail');
+    return `
                 <button onclick="navigate('${item.route}')"
                   class="w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition ${active ? 'bg-white/15 text-white' : 'text-slate-300 hover:bg-white/10 hover:text-white'}">
                   <i data-lucide="${item.icon}" class="w-4 h-4"></i>
                   <span>${item.label}</span>
                 </button>
               `;
-            }).join('')}
+  }).join('')}
           </nav>
         </div>
 
@@ -1832,10 +1814,10 @@ function renderMgmtReports() {
             </thead>
             <tbody class="divide-y divide-slate-100">
               ${HOSTELS.map(h => {
-                const hl = appState.complaints.filter(c => c.hostel === h);
-                const hr = hl.filter(c => c.status === 'Resolved').length;
-                const ho = hl.filter(c => c.overdueDays > 0 && c.status !== 'Resolved').length;
-                return `
+    const hl = appState.complaints.filter(c => c.hostel === h);
+    const hr = hl.filter(c => c.status === 'Resolved').length;
+    const ho = hl.filter(c => c.overdueDays > 0 && c.status !== 'Resolved').length;
+    return `
                   <tr>
                     <td class="py-2.5 pr-2 font-medium text-slate-800">${h}</td>
                     <td class="py-2.5 px-2">${hl.length}</td>
@@ -1843,7 +1825,7 @@ function renderMgmtReports() {
                     <td class="py-2.5 pl-2 text-red-600 font-semibold">${ho}</td>
                   </tr>
                 `;
-              }).join('')}
+  }).join('')}
             </tbody>
           </table>
         </div>
