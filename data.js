@@ -35,8 +35,8 @@ const AUDIT_ACTION_TYPES = [
 ];
 
 
-   function getCrestSvg(size = 36) {
-  return `<img src="logo.png" width="${size}" height="${size}" alt="SIT Tumkur Logo" class="shrink-0 object-contain rounded-full" />`;
+  function getCrestSvg(size = 36) {
+  return `<img src="YOUR_EXACT_FILENAME" width="${size}" height="${size}" alt="SIT Tumkur Logo" class="shrink-0 object-contain rounded-full" />`;
 }
 
 function getQrSvg(size = 84) {
