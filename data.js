@@ -40,9 +40,8 @@ function getCrestSvg(size = 36) {
 }
 
 function getQrSvg(size = 84) {
-  return `<img src="hostellink-qr-code.png" width="${size}" height="${size}" alt="HostelLink QR Code" class="shrink-0 rounded bg-white p-1 border border-slate-200 object-contain" />`;
+  return `<img src="My_QR_Code_1-1024.jpeg" width="${size}" height="${size}" alt="HostelLink QR Code" class="shrink-0 rounded bg-white p-1 border border-slate-200 object-contain" />`;
 }
-
 // =========================================================================
 // INITIAL SEED DATA (Grounded in hostellinkidt.base44.app & Screenshots)
 // =========================================================================
