@@ -34,26 +34,13 @@ const AUDIT_ACTION_TYPES = [
   'Chief Warden intervention'
 ];
 
-function getCrestSvg(size = 36) {
-  return `
-    <svg width="${size}" height="${size}" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0">
-      <circle cx="32" cy="32" r="30" fill="#FFFDF9" stroke="#C2410C" stroke-width="2.5"/>
-      <circle cx="32" cy="32" r="24" fill="#EFF6FF" stroke="#183459" stroke-width="1.5"/>
-      <path d="M32 14L44 21V34C44 42 38.5 48.5 32 51C25.5 48.5 20 42 20 34V21L32 14Z" fill="#183459" fill-opacity="0.12" stroke="#183459" stroke-width="1.8"/>
-      <circle cx="32" cy="29" r="5" fill="#D97706"/>
-      <path d="M24 39C26.5 36.5 29.2 35.5 32 35.5C34.8 35.5 37.5 36.5 40 39" stroke="#183459" stroke-width="2" stroke-linecap="round"/>
-      <text x="32" y="57.5" text-anchor="middle" font-size="6.5" font-weight="700" fill="#183459" font-family="Inter, sans-serif">SIT TUMKUR</text>
-    </svg>
-  `;
+
+   function getCrestSvg(size = 36) {
+  return `<img src="logo.png" width="${size}" height="${size}" alt="SIT Tumkur Logo" class="shrink-0 object-contain rounded-full" />`;
 }
 
 function getQrSvg(size = 84) {
-  return `
-    <svg width="${size}" height="${size}" viewBox="0 0 29 29" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0 rounded bg-white p-1 border border-slate-200">
-      <rect width="29" height="29" fill="white"/>
-      <path fill="#111827" d="M1 1h7v7H1V1zm1 1v5h5V2H2zm1 1h3v3H3V3zm18-2h7v7h-7V1zm1 1v5h5V2h-5zm1 1h3v3h-3V3zM1 21h7v7H1v-7zm1 1v5h5v-5H2zm1 1h3v3H3v-3zm8-19h2v2h-2V4zm3 0h2v1h-2V4zm-3 3h1v2h-1V7zm2 0h3v1h-3V7zm4 0h1v3h-1V7zm-9 3h2v2H9v-2zm3 0h2v1h-2v-1zm3 1h2v2h-2v-2zm3-1h1v2h-1v-2zM1 10h2v2H1v-2zm3 1h2v2H4v-2zm3-1h1v3H7v-3zm4 2h3v2h-3v-2zm4 1h2v2h-2v-2zm3-1h2v3h-2v-3zm3 1h2v2h-2v-2zm3-1h2v2h-2v-2zM1 14h1v2H1v-2zm2 1h2v1H3v-1zm3-1h2v2H6v-2zm3 1h1v2H9v-2zm2-1h2v1h-2v-1zm3 1h3v2h-3v-2zm4-1h1v2h-1v-2zm2 1h2v2h-2v-2zm3-1h2v1h-2v-1zm3 1h2v2h-2v-2zM1 17h3v2H1v-2zm4 1h2v1H5v-1zm3-1h2v2H8v-2zm4 0h2v2h-2v-2zm3 1h2v1h-2v-1zm3-1h3v2h-3v-2zm4 1h2v1h-2v-1zm3-1h2v2h-2v-2zM10 21h2v2h-2v-2zm3 1h2v2h-2v-2zm3-1h2v1h-2v-1zm3 1h2v2h-2v-2zm3-1h2v2h-2v-2zm3 1h2v2h-2v-2zM10 25h1v3h-1v-3zm2 1h3v2h-3v-2zm4-1h2v2h-2v-2zm3 1h2v2h-2v-2zm3-1h3v3h-3v-3zm4 1h2v2h-2v-2z"/>
-    </svg>
-  `;
+  return `<img src="qr.png" width="${size}" height="${size}" alt="HostelLink QR Code" class="shrink-0 rounded bg-white p-1 border border-slate-200 object-contain" />`;
 }
 
 // =========================================================================
